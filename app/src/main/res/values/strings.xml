@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sky</string>
+    <string name="wallpaper_description">A sky that changes through the day.</string>
+    <string name="preview">Preview of the wallpaper</string>
+    <string name="mode">Mode</string>
+    <string name="mode_live">Live wallpaper</string>
+    <string name="mode_picture">Changing picture</string>
+    <string name="mode_picture_hint">The app sets a new picture for the home screen and the lock screen every 15 minutes.</string>
+    <string name="moving_swirls">Moving swirls</string>
+    <string name="motion_blocked">The swirls do not move now, because battery saver or \"Remove animations\" is on.</string>
+    <string name="sky">Sky</string>
+    <string name="sky_follow">Follow the time of day</string>
+    <string name="grain">Grain</string>
+    <string name="set_live_wallpaper">Set the live wallpaper</string>
+</resources>
